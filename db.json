@@ -1,0 +1,156 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john",
+      "password": "12345"
+    },
+    {
+      "id": "2",
+      "username": "jane",
+      "password": "abcd"
+    }
+  ],
+  "cars": [
+    {
+      "id": "1",
+      "name": "Maruti Swift",
+      "brand": "Maruti",
+      "price": 1200,
+      "fuel": "Petrol",
+      "seats": 5,
+      "transmission": "Manual",
+      "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/159099/swift-exterior-right-front-three-quarter.jpeg",
+      "available": false,
+      "pricePerHour": 200,
+      "rating": 4.5,
+      "totalReviews": 120,
+      "location": "Pune",
+      "mileage": "18 km/l",
+      "fuelCapacity": "40L",
+      "description": "Comfortable sedan ideal for city and highway travel.",
+      "unavailableDates": [
+        "2026-04-20",
+        "2026-04-21"
+      ],
+      "vendor": {
+        "name": "City Car Rentals",
+        "contact": "9876543210"
+      },
+      "insuranceIncluded": true,
+      "driverAvailable": true,
+      "driverChargePerDay": 500
+    },
+    {
+      "id": "2",
+      "name": "Hyundai Creta",
+      "brand": "Hyundai",
+      "price": 2500,
+      "fuel": "Diesel",
+      "seats": 5,
+      "transmission": "Automatic",
+      "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/159099/swift-exterior-right-front-three-quarter.jpeg",
+      "available": true,
+      "pricePerHour": 200,
+      "rating": 4.5,
+      "totalReviews": 120,
+      "location": "Pune",
+      "mileage": "18 km/l",
+      "fuelCapacity": "40L",
+      "description": "Comfortable sedan ideal for city and highway travel.",
+      "unavailableDates": [
+        "2026-04-20",
+        "2026-04-21"
+      ],
+      "vendor": {
+        "name": "City Car Rentals",
+        "contact": "9876543210"
+      },
+      "insuranceIncluded": true,
+      "driverAvailable": true,
+      "driverChargePerDay": 500
+    },
+    {
+      "id": "3",
+      "name": "Mahindra Thar",
+      "brand": "Mahindra",
+      "price": 3000,
+      "fuel": "Diesel",
+      "seats": 4,
+      "transmission": "Manual",
+      "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/159099/swift-exterior-right-front-three-quarter.jpeg",
+      "available": false,
+      "pricePerHour": 200,
+      "rating": 4.5,
+      "totalReviews": 120,
+      "location": "Pune",
+      "mileage": "18 km/l",
+      "fuelCapacity": "40L",
+      "description": "Comfortable sedan ideal for city and highway travel.",
+      "unavailableDates": [
+        "2026-04-20",
+        "2026-04-21"
+      ],
+      "vendor": {
+        "name": "City Car Rentals",
+        "contact": "9876543210"
+      },
+      "insuranceIncluded": true,
+      "driverAvailable": true,
+      "driverChargePerDay": 500
+    },
+    {
+      "id": "4",
+      "name": "Tata Nexon",
+      "brand": "Tata",
+      "price": 1800,
+      "fuel": "Petrol",
+      "seats": 5,
+      "transmission": "Automatic",
+      "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/159099/swift-exterior-right-front-three-quarter.jpeg",
+      "available": true,
+      "pricePerHour": 200,
+      "rating": 4.5,
+      "totalReviews": 120,
+      "location": "Pune",
+      "mileage": "18 km/l",
+      "fuelCapacity": "40L",
+      "description": "Comfortable sedan ideal for city and highway travel.",
+      "unavailableDates": [
+        "2026-04-20",
+        "2026-04-21"
+      ],
+      "vendor": {
+        "name": "City Car Rentals",
+        "contact": "9876543210"
+      },
+      "insuranceIncluded": true,
+      "driverAvailable": true,
+      "driverChargePerDay": 500
+    }
+  ],
+  "bookings": [
+    {
+      "uname": "gfg",
+      "address": "cv",
+      "payment": "UPI",
+      "carName": "Maruti Swift",
+      "id": "6gvMAjp0Hc4"
+    },
+    {
+      "uname": "gg",
+      "address": "ccv",
+      "payment": "CASH",
+      "carName": "Maruti Swift",
+      "id": "ag2hGsV-lcw"
+    },
+    {
+      "uname": "gfg",
+      "address": "ccv",
+      "payment": "UPI",
+      "carName": "Maruti Swift",
+      "id": "s7t9cj8dkCI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

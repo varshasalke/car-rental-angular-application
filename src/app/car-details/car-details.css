@@ -1,0 +1,103 @@
+.car-container {
+  display: flex;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.image-section {
+  position: relative;
+  flex: 1;
+}
+
+.image-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: red;
+  color: #fff;
+  font-size: 12px;
+}
+
+.badge.available {
+  background: green;
+}
+
+.details-section {
+  flex: 1;
+  padding: 20px;
+}
+
+.details-section h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.description {
+  color: #555;
+  margin: 10px 0;
+}
+
+.price {
+  font-size: 22px;
+  color: #2c7be5;
+  margin: 15px 0;
+}
+
+.price span {
+  font-size: 14px;
+  color: #888;
+  margin-left: 10px;
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.rating {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.extras p {
+  margin: 5px 0;
+}
+
+.vendor {
+  margin-top: 15px;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.book-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #ff6b00;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  background: #e65c00;
+}

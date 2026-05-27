@@ -1,0 +1,36 @@
+
+
+<div class="container">
+  <h2>Available Cars</h2>
+<input (input)="searchText.set($any($event.target).value)" placeholder="Search cars..." />
+&nbsp;&nbsp;
+<select (change)="fuelFilter.set($any($event.target).value)">
+  <option value="">All</option>
+  <option value="Petrol">Petrol</option>
+  <option value="Diesel">Diesel</option>
+</select>
+<br><br>
+  <div class="car-grid">
+    <div class="car-card" *ngFor="let car of filteredCars()">
+      
+      <img [src]="car.image" alt="car image" (click)="openCarDetails(car)"/>
+
+      <h3>{{ car.name }}</h3>
+      <p><b>Brand:</b> {{ car.brand }}</p>
+      <p><b>Fuel:</b> {{ car.fuel }}</p>
+      <p><b>Seats:</b> {{ car.seats }}</p>
+      <p><b>Transmission:</b> {{ car.transmission }}</p>
+
+      <h4>₹ {{ car.price }} / day</h4>
+
+      <button 
+        [disabled]="!car.available"
+        [ngClass]="car.available ? 'book-btn' : 'disabled-btn'" (click)="onBookClick(car)">
+        
+        {{ car.available ? 'Book Now' : 'Not Available' }}
+      </button>
+
+    </div>
+  </div>
+</div>
+
